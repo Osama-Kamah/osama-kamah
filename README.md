@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Osama Mostafa
 
-<!--
-**Osama-Kamah/osama-kamah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MPH candidate in Health Economics at the University of Alberta.
 
-Here are some ideas to get you started:
+I work on analyzing health program data and building decision-support tools for health systems and humanitarian operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+
+- Health economics
+- Health service utilization analysis
+- Program evaluation
+- Data analysis using R
+- Automation workflows using n8n
+
+## Current Work
+
+- Analyzing service utilization in mobile health teams
+- Estimating cost per visit and cost per service
+- Building automation workflows for reporting
+
+## Tools
+
+R  
+GitHub  
+n8n  
+Excel  
+
+## Goal
+
+Building analytical and automation tools that improve efficiency and decision-making in health programs.
